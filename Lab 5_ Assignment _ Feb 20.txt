@@ -1,0 +1,23 @@
+#!/bin/bash
+
+#Working Directory
+cd /home/anu_panthy/Practice_Folder
+
+#making Directory 
+mkdir newfolder
+
+#Create an empty txt file
+touch newfolder/myfile.txt
+
+echo "Script Finished Successfully"
+
+
+
+
+
+
+
+
+
+
+
